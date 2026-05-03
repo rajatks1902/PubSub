@@ -10,7 +10,9 @@ public class MassagePublisherController {
         this.massagePublisherService = massagePublisherService;
     }
 
-    public  void createTopic(){
+    public  void publishMessage(String topicId, String content){
+
+
 
     }
 
