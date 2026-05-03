@@ -10,6 +10,9 @@ public class Topic {
 
     private Long createdAt;
 
+    private MessageSubject messageSubject = new MessageSubject();
+
+
     public Topic(){
 
     }
@@ -19,6 +22,10 @@ public class Topic {
         this.name = name;
         this.isActive = isActive;
         this.createdAt = createdAt;
+    }
+
+    public MessageSubject getMessageSubject() {
+        return messageSubject;
     }
 
     @Override
